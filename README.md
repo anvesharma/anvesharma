@@ -1,6 +1,6 @@
 # Hi, I'm Anvesh 👋
 
-I build products end to end, from the idea and go-to-market to the full-stack code that ships them.
+I believe in using technology to solve hard problems. Here are a few products I've built on the side.
 
 ---
 

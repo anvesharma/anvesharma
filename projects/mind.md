@@ -1,6 +1,6 @@
 # Mind: peer-assessment platform for talent discovery
 
-**[Try it live at discovermind.net](https://www.discovermind.net)** · Status: **Live** · Solo founder and full-stack engineer
+**[Try it live at discovermind.net](https://www.discovermind.net)** · Status: **Live** · Side project, designed and built solo
 
 ![Mind landing page](../assets/mind/landing.jpg)
 
