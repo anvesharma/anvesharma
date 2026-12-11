@@ -1,6 +1,6 @@
 # Hi, I'm Anvesh 👋
 
-I believe in using technology to solve hard problems. Here are a few products I've built on the side.
+I believe in using technology to solve hard problems.
 
 ---
 
