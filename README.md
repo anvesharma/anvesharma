@@ -19,10 +19,12 @@ Colleagues rate each other on 33 attributes. Mind turns that into **Leader / Man
 
 ---
 
-### [Alliance](projects/alliance.md): iOS app
+### [Alliance](projects/alliance.md): a community that keeps you safe
 ![Status: In development](https://img.shields.io/badge/status-in%20development-ef9f27) ![iOS](https://img.shields.io/badge/platform-iOS-0d1f35)
 
-*Details coming soon.*
+A neighborhood safety app for New York City. One press of **SOS** alerts verified neighbors a few blocks away and shows the person who's on the way, live. Alerts and reports feed an **hour-by-hour safety map** and **safe walking routes**. Privacy is built in: no location trails, and exact alert locations are erased after use.
+
+`React Native` `Expo` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL + PostGIS` `H3 geo-indexing`
 
 **[📖 Project page](projects/alliance.md)**
 
