@@ -24,6 +24,8 @@ Colleagues rate each other on 33 attributes. Mind turns that into **Leader / Man
 
 A neighborhood safety app for New York City. One press of **SOS** alerts verified neighbors a few blocks away and shows the person who's on the way, live. Alerts and reports feed an **hour-by-hour safety map** and **safe walking routes**. Privacy is built in: no location trails, and exact alert locations are erased after use.
 
+<a href="projects/alliance.md"><img src="assets/alliance/safety-map.png" width="24%" alt="Safety map"></a> <a href="projects/alliance.md"><img src="assets/alliance/helpers-on-the-way.png" width="24%" alt="Helpers on the way"></a> <a href="projects/alliance.md"><img src="assets/alliance/help-others.png" width="24%" alt="Help others"></a> <a href="projects/alliance.md"><img src="assets/alliance/walking-to-help-helpers-view.png" width="24%" alt="Walking to help"></a>
+
 `React Native` `Expo` `TypeScript` `Node.js` `Socket.IO` `PostgreSQL + PostGIS` `H3 geo-indexing`
 
 **[📖 Project page](projects/alliance.md)**
